@@ -1,0 +1,9 @@
+## Current Versions
+
+| Date | Version | Downloads | Bukkit Version |
+| ---- | ------- | --------- | -------------- |
+| | 3.0-SNAPSHOT | [#13+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.12 |
+| | 2.3-SNAPSHOT | [#6+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.12 |
+| | 2.2-SNAPSHOT | [#3+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.11 |
+| 2016-06-13 | 2.0.1 | [2.0.1 on dev.bukkit.org](https://dev.bukkit.org/projects/nbteditor/files/921023) | 1.9 |
+| 2016-05-14 | 2.0 | [2.0 on dev.bukkit.org](https://dev.bukkit.org/projects/nbteditor/files/918158) | 1.9 |
