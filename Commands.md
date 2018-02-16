@@ -59,8 +59,9 @@ To use this command you must be looking at a nearby tile, only special tiles can
 
 To use this command you must be looking at a nearby spawner.
 
+**The /nbtspawner command has all the sub-commands of /nbttile plus a few more...**
+
 <table>
-  <tr><td>/nbtspawner info</td><td>Displays spawner information.</td></tr>
   <tr><td>/nbtspawner add &lt;entity&gt; [weight]</td><td>Adds an entity as spawning possibility, weight sets the probability of spawning.</td></tr>
   <tr><td>/nbtspawner additem [weight]</td><td>Adds an entity from an item as spawning possibility, weight sets the probability of spawning. The item can be a Book of Souls, a Firework Rocket or a Spawn Egg.</td></tr>
   <tr><td>/nbtspawner del &lt;index&gt;</td><td>Removes an entity from the spawner, by index.</td></tr>
@@ -85,24 +86,23 @@ Used to store and retrieve items, useful to store BoSs and other edited items.
   <tr><td>/itemstorage list</td><td>Lists stored items.</td></tr>
 </table>
 
-## /nbtenchant &lt;enchantment&gt; [level]
+## /nbtenchant
 
 * **Permission:** nbteditor.nbtenchant
 * **Alias:** /nbte
 
 Used to enchant any item with any combination of enchantments. You must be holding the item to be enchanted.
 
-If no level is provided it will cap at the normal max level for that enchantment.
-
-Use level = 0 to remove a specific enchantment.
-
-When used on enchanted books it will save the enchantment on the book to be used on an anvil. It will not apply the enchantment to the book itself.
-
 <table>
+  <tr><td>/nbtenchant &lt;enchantment&gt; [level]</td><td>Adds/Updates item enchantments. Use level = 0 to remove a specific enchantment.</td></tr>
   <tr><td>/nbtenchant clear</td><td>Clears all enchantments from the item.</td></tr>
 </table>
 
-## /nbtpotion &lt;effect&gt; [level] [duration]
+If no level is provided it will cap at the normal max level for that enchantment.
+
+When used on enchanted books it will save the enchantment on the book to be used on an anvil. It will not apply the enchantment to the book itself.
+
+## /nbtpotion
 
 * **Permission:** nbteditor.nbtpotion
 * **Alias:** /nbtp
@@ -112,8 +112,10 @@ Used to edit custom potions, grab any potion and run the command.
 * The original effect of the potion will be removed when adding a custom one.
 * The potion will be called 'Uncraftable Potion' (use '/nbtitem var Name' to rename items).
 
-The level defaults to 1 and the time to 30 seconds (with exception of InstantDamage and InstantHealth).
+<table>
+  <tr><td>/nbtpotion &lt;effect&gt; [level] [duration]</td><td>Adds/Updates potion effects. Use level = 0 to remove a specific effect.</td></tr>
+</table>
 
-Use level = 0 to remove a specific effect.
+The level defaults to 1 and the time to 30 seconds (with exception of InstantDamage and InstantHealth).
 
 Duration is in ticks (20 ticks = 1 sec.) or with the format 0000d00h00m00s, e.g. 1m30s for 1 minute and 30 seconds.
