@@ -2,6 +2,7 @@
 
 | Date | Version | Downloads | Bukkit Version |
 | ---- | ------- | --------- | -------------- |
+| 2018-03-12 | 3.0 | [3.0 on dev.bukkit.org](https://dev.bukkit.org/projects/nbteditor/files/2540513) | 1.12 |
 | | 3.0-SNAPSHOT | [#13+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.12 |
 | | 2.3-SNAPSHOT | [#6+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.12 |
 | | 2.2-SNAPSHOT | [#3+ on Jenkins](https://jenkins.androkai.net/job/NBTEditor/) | 1.11 |
