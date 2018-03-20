@@ -1,4 +1,4 @@
-All items can be edited using the [`/nbtitem (/nbti)`](Commands#nbtitem) command.
+All items can be edited using the [`/nbtitem` (`/nbti`)](Commands#nbtitem) command.
 
 ## Editing Variables
 
@@ -11,6 +11,14 @@ To clear a variable use the `/nbti clearvar <variable>` command.
 ## Editing Attribute Modifiers
 
 It's also possible to edit attribute modifiers using the `/nbti mod` command. Check the [command list](Commands#nbtitem) for all the commands and the [Minecraft Wiki for more information on Attribute Modifiers](https://minecraft.gamepedia.com/Attribute#Modifiers).
+
+## Editing Enchantments
+
+Any item can be enchanted using the [`/nbtenchant` (`/nbte`)](Commands#nbtenchant) command. More information on the [commands page](Commands#nbtenchant).
+
+## Editing Potions
+
+Potions can be edited using the [`/nbtpotion` (`/nbtp`)](Commands#nbtpotion) command. More information on the [commands page](Commands#nbtpotion).
 
 ## Converting to Command
 
