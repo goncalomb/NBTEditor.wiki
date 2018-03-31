@@ -1,4 +1,4 @@
-Some special tiles can be edited using the [`/nbtitem` (`/nbti`)](Commands#nbttile) command, things like beacons, beds, chests, command blocks, spawners etc.
+Some special tiles can be edited using the [`/nbttile` (`/nbtt`)](Commands#nbttile) command, things like beacons, beds, chests, command blocks, spawners etc.
 
 ## Editing Variables
 
